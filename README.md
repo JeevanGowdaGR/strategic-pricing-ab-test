@@ -2,7 +2,7 @@
 
 ## Executive Summary
 
-This project evaluates the financial viability and operational risk of increasing a product's price point from $19.99 to $24.99.
+This project analyzes pricing strategy using A/B testing and non-inferiority testing to evaluate whether increasing price impacts conversion while maintaining profitability.
 
 Unlike a standard A/B test which seeks to find a "winner," this analysis employs Non-Inferiority Testing. The goal was to prove that the higher price point would not cause the conversion rate (CVR) to drop below a critical 8% break-even floor, thereby ensuring the revenue lift justifies the loss in customer volume.
 
@@ -119,3 +119,24 @@ Based on the thin safety margin, I recommend a Guarded Rollout rather than a ful
 
 * ```requirements.txt```: Necessary libraries (pandas, numpy, statsmodels, scipy).
 
+
+## Tech Stack
+- Python
+- Pandas, NumPy
+- Statsmodels, SciPy
+- Matplotlib
+- A/B Testing (Non-Inferiority Testing)
+
+
+## How to Run
+
+1. Clone the repository:
+git clone https://github.com/JeevanGowdaGR/strategic-pricing-ab-test.git
+cd strategic-pricing-ab-test
+
+2. Install dependencies:
+pip install pandas numpy statsmodels scipy matplotlib
+
+
+## Author
+Jeevan GR
