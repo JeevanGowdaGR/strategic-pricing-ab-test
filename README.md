@@ -1,4 +1,4 @@
-# Strategic Pricing Analysis: Minimizing Risk In Price Elasticity Testing
+# Strategic Pricing A/B Test
 
 ## Executive Summary
 
@@ -113,7 +113,7 @@ Based on the thin safety margin, I recommend a Guarded Rollout rather than a ful
 
 ## Project Structure
 
-* ```strategic_pricing_analysis.ipynb```: Full Python implementation and statistical visualizations.
+* `Strategic_Pricing_Analysis.ipynb`: Full Python implementation and statistical visualizations.
 
 * ```data/```: Synthetic dataset representing the 10,000 test participants.
 
