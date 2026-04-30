@@ -132,6 +132,7 @@ Based on the thin safety margin, I recommend a Guarded Rollout rather than a ful
 
 1. Clone the repository:
 git clone https://github.com/JeevanGowdaGR/strategic-pricing-ab-test.git
+
 cd strategic-pricing-ab-test
 
 2. Install dependencies:
